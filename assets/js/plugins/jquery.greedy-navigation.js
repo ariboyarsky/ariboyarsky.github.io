@@ -19,6 +19,9 @@ function updateNav() {
   // The visible list is overflowing the nav
   if($vlinks.width() > availableSpace) {
 
+    // Keep the site title in the masthead when every menu link has moved.
+    if ($vlinks.children().length === 1) return;
+
     // Record the width of the list
     breaks.push($vlinks.width());
 

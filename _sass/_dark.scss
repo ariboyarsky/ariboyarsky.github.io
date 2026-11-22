@@ -171,6 +171,10 @@ html[data-theme="dark"] {
   .greedy-nav {
     background: $dark-background;
 
+    button {
+      color: $dark-text;
+    }
+
     a {
       color: $dark-masthead-link;
 
