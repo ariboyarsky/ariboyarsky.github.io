@@ -13,7 +13,7 @@ author_profile: true
   <br />
   Winner, [Deming Center Doctoral Fellowship](https://business.columbia.edu/demingcenter/research/doctoral-fellows), 2023.
   <br />
-  Oral presentation at [ACIC, 2024](https://sci-info.org/wp-content/uploads/2024/05/2024-SCI-Abstract-Book.pdf).
+  [ACIC, 2024](https://sci-info.org/wp-content/uploads/2024/05/2024-SCI-Abstract-Book.pdf), Oral.
   <br />
   <div class="resource-links" aria-label="Paper resources">
     <a class="resource-link" href="https://arxiv.org/abs/2611.16242">arXiv</a>
