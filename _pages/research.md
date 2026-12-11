@@ -68,7 +68,3 @@ A large body of research in the social and physical sciences is concerned with t
   **Ari Boyarsky**
   <br />
   Ph.D. Dissertation, Columbia University, 2026.
-  <br />
-  <div class="resource-links" aria-label="Dissertation resources">
-    <a class="resource-link" href="https://doi.org/10.7916/trwm-5r64">Academic Commons</a>
-  </div>
